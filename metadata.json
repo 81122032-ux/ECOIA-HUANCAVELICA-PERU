@@ -1,0 +1,6 @@
+{
+  "name": "EcoHuancavelica AI",
+  "description": "Plataforma inteligente de gestión ambiental y reciclaje para Huancavelica, Perú.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
